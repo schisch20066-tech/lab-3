@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="transaction_types">
+        <item>Расход</item>
+        <item>Доход</item>
+    </string-array>
+    <string-array name="filters">
+        <item>Все операции</item>
+        <item>Доходы</item>
+        <item>Расходы</item>
+    </string-array>
+</resources>

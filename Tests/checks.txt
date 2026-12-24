@@ -1,0 +1,23 @@
+--------- beginning of system
+--------- beginning of main
+12-25 01:10:16.434  2823  2823 I Lab3    : PASS blank name
+12-25 01:10:16.969  2823  2823 I Lab3    : PASS reject 0
+12-25 01:10:17.087  2823  2823 I Lab3    : PASS reject -2
+12-25 01:10:17.210  2823  2823 I Lab3    : PASS reject 10,123
+12-25 01:10:18.403  2823  2823 I Lab3    : PASS Баланс: 23 449,50 ₽
+12-25 01:10:18.431  2823  2823 I Lab3    : PASS four records
+12-25 01:10:39.846  2927  2927 I Lab3    : PASS Баланс: 23 449,50 ₽
+12-25 01:10:39.881  2927  2927 I Lab3    : PASS restart
+12-25 01:10:47.389  2927  2927 I Lab3    : PASS newest first
+12-25 01:10:53.734  2927  2927 I Lab3    : PASS menu settings
+12-25 01:11:00.852  2927  2927 I Lab3    : PASS oldest first
+12-25 01:11:05.277  2927  2927 I Lab3    : PASS incomes
+12-25 01:11:06.360  2927  2927 I Lab3    : PASS expenses
+12-25 01:11:10.106  2927  2927 I Lab3    : PASS search
+12-25 01:11:10.159  2927  2927 I Lab3    : PASS no matches
+12-25 01:11:16.370  2927  2927 I Lab3    : PASS delete
+12-25 01:11:18.609  2927  2927 I Lab3    : PASS Баланс: 24 049,50 ₽
+12-25 01:11:21.689  2927  2942 I Lab3    : PASS settings button
+12-25 01:11:25.486  2927  2942 I Lab3    : PASS menu history
+12-25 01:11:28.635  2927  2942 I Lab3    : PASS menu home
+12-25 01:11:30.614  2927  2942 I Lab3    : PASS back

@@ -1,0 +1,29 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Настройки"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Учёт расходов • версия 2.0" />
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="Приложение для учёта личных доходов и расходов. Операции хранятся на устройстве."/>
+    <Switch android:id="@+id/oldFirst" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:minHeight="48dp" android:text="Сначала старые операции"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Отключите переключатель, чтобы видеть новые записи в начале истории."/>
+    <Switch android:id="@+id/showDate" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:minHeight="48dp" android:text="Показывать дату и время"/>
+</LinearLayout>
